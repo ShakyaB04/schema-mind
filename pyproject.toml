@@ -13,7 +13,7 @@ authors = [{name = "Shakya Bhattacharyya"}]
 dependencies = ["pandas>=2.2,<4", "sqlglot>=26,<30", "streamlit>=1.40,<2", "python-dotenv>=1.0,<2"]
 
 [project.optional-dependencies]
-llm = ["torch>=2.4", "transformers>=5.6,<6", "accelerate>=1.6"]
+llm = ["torch>=2.4", "transformers>=4.51,<6", "accelerate>=1.0"]
 dev = ["pytest>=8,<10", "ruff>=0.8"]
 
 [tool.setuptools.packages.find]
